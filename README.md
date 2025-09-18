@@ -1,6 +1,6 @@
 # MemorySpring
 
-MemorySpring is a project that aims to create a shared stream of consciousness. It's like a digital river of thoughts, memories, and fleeting moments from anonymous minds. Anyone can contribute their own drop to the stream and watch it become part of a greater whole.
+[MemorySpring](https://memories-front.vercel.app) is a project that aims to create a shared stream of consciousness. It's like a digital river of thoughts, memories, and fleeting moments from anonymous minds. Anyone can contribute their own drop to the stream and watch it become part of a greater whole.
 
 For a more detailed explanation of the project's concept, please read [CONCEPT.md](CONCEPT.md).
 
