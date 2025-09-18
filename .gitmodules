@@ -1,6 +1,6 @@
 [submodule "memories-front"]
 	path = memories-front
-	url = git@github.com:hi-watana/memories-front.git
+	url = https://github.com/hi-watana/memories-front.git
 [submodule "memories-api"]
 	path = memories-api
-	url = git@github.com:hi-watana/memories-api.git
+	url = https://github.com/hi-watana/memories-api.git
