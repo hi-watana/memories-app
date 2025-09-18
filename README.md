@@ -31,4 +31,4 @@ For installation instructions for the frontend and backend, please refer to the 
 *   [memories-front/README.md](memories-front/README.md)
 *   [memories-api/README.md](memories-api/README.md)
 
-An example implementation of a BFF using Vercel Serverless Functions will be provided in the `examples` directory in the future.
+An example implementation of a BFF using Vercel Serverless Functions is provided in the `examples` directory.

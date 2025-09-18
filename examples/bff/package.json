@@ -1,0 +1,26 @@
+{
+  "name": "memories-bff",
+  "version": "1.0.0",
+  "description": "Backend for Frontend for Memories app",
+  "main": "api/notes.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@vercel/node": "^2.3.0",
+    "cors": "^2.8.5",
+    "jose": "^6.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/node-fetch": "^2.6.11",
+    "typescript": "^5.5.3"
+  }
+}
